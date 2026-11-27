@@ -1,0 +1,164 @@
+/* =========================================
+   ESTILOS PRINCIPALES - TIENDA GAMESIR
+   ========================================= */
+
+/* 1. Variables de color (Modo Oscuro por defecto) */
+:root {
+    --fondo: #0b0d0f;
+    --tarjeta: #14181c;
+    --tarjeta-hover: #1b2126;
+    --texto: #f4f7f2;
+    --texto-suave: #aab2b9;
+    --verde-neon: #8aff00;
+    --verde-hover: #a6ff3d;
+    --borde: rgba(255, 255, 255, 0.12);
+}
+
+/* Variables cuando se active el Modo Claro con JS */
+body.modo-claro {
+    --fondo: #f4f6f8;
+    --tarjeta: #ffffff;
+    --tarjeta-hover: #eef2f5;
+    --texto: #14181c;
+    --texto-suave: #555e68;
+    --borde: rgba(0, 0, 0, 0.12);
+}
+
+/* 2. Estilos generales */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.texto-acento {
+    color: var(--verde-neon);
+}
+
+/* 3. Barra de navegación */
+.navbar-gamer {
+    background-color: #0b0d0f;
+    border-bottom: 1px solid var(--borde);
+}
+
+.navbar-gamer .nav-link {
+    color: #aab2b9;
+    font-weight: 600;
+}
+
+.navbar-gamer .nav-link:hover,
+.navbar-gamer .nav-link.active {
+    color: var(--verde-neon);
+}
+
+/* 4. Botones principales */
+.btn-gamer {
+    background-color: var(--verde-neon);
+    color: #101510;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: 0.2s;
+}
+
+.btn-gamer:hover {
+    background-color: var(--verde-hover);
+    color: #101510;
+    transform: translateY(-2px);
+}
+
+/* 5. Tarjetas de controles (Estilo de tu imagen 3) */
+.producto-card {
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.producto-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--verde-neon);
+}
+
+.producto-imagen {
+    background-color: #1a2024;
+    padding: 25px;
+    text-align: center;
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.producto-imagen img {
+    max-height: 180px;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.producto-card:hover .producto-imagen img {
+    transform: scale(1.05);
+}
+
+.producto-marca {
+    color: var(--verde-neon);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.producto-precio {
+    color: var(--verde-neon);
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+/* 6. Página individual del control (Estilo de tu imagen 1) */
+.barra-compra {
+    background-color: #14181c;
+    border-bottom: 1px solid var(--borde);
+    padding: 12px 0;
+}
+
+.caja-galeria {
+    background-color: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.tabla-specs {
+    color: var(--texto);
+}
+
+.tabla-specs td {
+    background-color: transparent !important;
+    color: var(--texto);
+    border-color: var(--borde);
+    padding: 14px 10px;
+}
+
+/* 7. Botón flotante para subir */
+.btn-subir {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--verde-neon);
+    color: #101510;
+    border: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    z-index: 1000;
+}
