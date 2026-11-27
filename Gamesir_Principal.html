@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series de Controles | GameSir Xbox</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-gamer sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">GAMESIR <span class="texto-acento">XBOX</span></a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Bienvenida</a>
+                <a class="nav-link active" href="principal.html">Series</a>
+                <button class="btn btn-outline-light btn-sm ms-2" onclick="cambiarTema()">
+                Tema
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de las 3 series -->
+    <main class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold">Elige una <span class="texto-acento">Serie</span></h1>
+            <p class="text-secondary">Selecciona la línea de controles que deseas explorar</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Botón / Tarjeta 1: Serie G7 -->
+            <div class="col-12 col-md-4">
+                <div class="producto-card p-4 text-center d-flex flex-column">
+                    <div class="producto-imagen rounded-3 mb-3">
+                        <img src="Multimedia/G7 SE (1).webp" alt="Serie G7">
+                    </div>
+                    <h3 class="fw-bold">Serie G7</h3>
+                    <p class="text-secondary small mb-4">Controles alámbricos competitivos con joysticks Hall Effect y carcasas intercambiables.</p>
+                    <a href="Serie_G7.html" class="btn btn-gamer w-100 mt-auto">Ver Serie G7</a>
+                </div>
+            </div>
+
+            <!-- Botón / Tarjeta 2: Serie G7 PRO -->
+            <div class="col-12 col-md-4">
+                <div class="producto-card p-4 text-center d-flex flex-column">
+                    <div class="producto-imagen rounded-3 mb-3">
+                        <img src="Multimedia/G7 PRO ZZZ (1).webp" alt="Serie G7 Pro">
+                    </div>
+                    <h3 class="fw-bold">Serie G7 Pro</h3>
+                    <p class="text-secondary small mb-4">Rendimiento inalámbrico tri-modo con tecnología Mag-Res TMR y topes de gatillo.</p>
+                    <a href="Serie_G7PRO.html" class="btn btn-gamer w-100 mt-auto">Ver Serie G7 Pro</a>
+                </div>
+            </div>
+
+            <!-- Botón / Tarjeta 3: Serie T7 PRO -->
+            <div class="col-12 col-md-4">
+                <div class="producto-card p-4 text-center d-flex flex-column">
+                    <div class="producto-imagen rounded-3 mb-3">
+                        <img src="Multimedia/T7 PRO Retro Green Tri Mode (1).webp" alt="Serie T7 Pro">
+                    </div>
+                    <h3 class="fw-bold">Serie T7 Pro</h3>
+                    <p class="text-secondary small mb-4">Diseño ergonómico avanzado con iluminación personalizada y respuesta ultrarrápida.</p>
+                    <a href="Serie_T7PRO.html" class="btn btn-gamer w-100 mt-auto">Ver Serie T7 Pro</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+<!-- FOOTER CON CONTADOR DE VISITAS -->
+<footer class="border-top border-secondary py-4 mt-5 text-center text-secondary">
+    <div class="container">
+        <p class="mb-1 fw-bold text-white">GAMESIR <span class="texto-acento">XBOX</span> — Proyecto Escolar PIA</p>
+        <p class="small mb-0">
+            Visitas desde este navegador: <span id="contador-visitas" class="badge bg-success">1</span>
+        </p>
+    </div>
+</footer>
+
+<!-- BOTÓN FLOTANTE PARA SUBIR -->
+<button class="btn-subir" onclick="subirArriba()" title="Volver arriba">↑</button>
+<script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+
+
+
+</body>
+</html>

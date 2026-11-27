@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida | GameSir Xbox</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navbar sencilla -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-gamer">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">GAMESIR <span class="texto-acento">XBOX</span></a>
+            <button class="btn btn-outline-light btn-sm ms-2" onclick="cambiarTema()">
+                Tema
+                </button>
+        </div>
+    </nav>
+
+    <!-- Contenido centrado de bienvenida -->
+    <main class="container my-auto py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="caja-galeria text-center p-4 p-md-5">
+                    <span class="badge bg-success mb-3 px-3 py-2">Pagina hecha por Fan</span>
+                    <h1 class="fw-bold mb-3">Bienvenido a <span class="texto-acento">GameSir Xbox</span></h1>
+                    
+                    <p class="text-secondary fs-5 mb-4">
+                        Creé esta página con el objetivo de dar a conocer los controles de terceros con licencia oficial para Xbox de la marca GameSir, demostrando que existen alternativas accesibles y de alto rendimiento frente a los mandos tradicionales.
+                    </p>
+                    <p class="text-secondary mb-4">
+                        Aquí podrás explorar sus distintas series, comparar sus tecnologías anti-drift (Hall Effect y TMR) y poderlos Comprar.
+                    </p>
+
+                    <!-- Botón para ir a la página principal de las 3 series -->
+                    <a href="Gamesir_Principal.html" class="btn btn-gamer btn-lg px-5">Explorar Series →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <section class="container py-5" id="contacto">
+    <div class="row justify-content-center">
+        <div class="col-lg-7">
+            <div class="caja-galeria p-4 p-md-5">
+                <h2 class="fw-bold mb-2">Contacto y <span class="texto-acento">Soporte</span></h2>
+                <p class="text-secondary mb-4">¿Tienes dudas sobre compatibilidad con Xbox Series X|S, Xbox One o PC? Escríbenos.</p>
+
+                <form id="formContacto" onsubmit="validarFormulario(event)">
+                    <div class="mb-3">
+                        <label class="form-label">Nombre</label>
+                        <input type="text" id="nombreContacto" class="form-control bg-dark text-white border-secondary" placeholder="Tu nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Correo electrónico</label>
+                        <input type="text" id="correoContacto" class="form-control bg-dark text-white border-secondary" placeholder="ejemplo@correo.com">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Mensaje o modelo de interés</label>
+                        <textarea id="mensajeContacto" rows="3" class="form-control bg-dark text-white border-secondary" placeholder="Ej. ¿El G7 SE funciona en Xbox One?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gamer w-100">Enviar mensaje</button>
+                    
+                    <!-- Aquí JS mostrará si hubo error o si se envió bien -->
+                    <div id="alerta-formulario" class="d-none"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER CON CONTADOR DE VISITAS -->
+<footer class="border-top border-secondary py-4 mt-5 text-center text-secondary">
+    <div class="container">
+        <p class="mb-1 fw-bold text-white">GAMESIR <span class="texto-acento">XBOX</span> — Proyecto Escolar PIA</p>
+        <p class="small mb-0">
+            Visitas desde este navegador: <span id="contador-visitas" class="badge bg-success">1</span>
+        </p>
+    </div>
+</footer>
+
+<!-- BOTÓN FLOTANTE PARA SUBIR -->
+<button class="btn-subir" onclick="subirArriba()" title="Volver arriba">↑</button>
+
+
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>

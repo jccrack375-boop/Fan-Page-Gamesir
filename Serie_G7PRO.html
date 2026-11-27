@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamesir G7 PRO</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/main.css">
+
+</head>
+<body>
+    <!-- Navbar sencilla -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-gamer sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">GAMESIR <span class="texto-acento">XBOX</span></a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="Gamesir_Principal.html">Regresar</a>
+                <a class="nav-link active" href="Serie_G7.html">Serie G7</a>
+                <a class="nav-link" href="Serie_G7PRO.html">Serie G7 Pro</a>
+                <a class="nav-link" href="Serie_T7PRO.html">Serie T7 Pro</a>
+                <button class="btn btn-outline-light btn-sm ms-2" onclick="cambiarTema()">
+                Tema
+                </button>
+                <button class="btn btn-gamer ms-lg-3" data-bs-toggle="modal" data-bs-target="#modalCarrito" onclick="mostrarCarrito()">
+                 Carrito <span id="contador-carrito" class="badge bg-dark text-white ms-1">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Catálogo de la serie -->
+    <main class="container py-5">
+        <h1 class="fw-bold mb-4">Nuestros <span class="texto-acento">controles</span></h1>
+
+        <div class="row g-4">
+            <!-- Tarjeta 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card d-flex flex-column">
+                    <div class="producto-imagen">
+                        <img src="Multimedia/G7 PRO ZZZ (1).webp" alt="GameSir G7 PRO ZZZ">
+                    </div>
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <span class="producto-marca mb-1">GAMESIR</span>
+                        <h4 class="fw-bold">GameSir G7 PRO ZZZ</h4>
+                        <p class="text-secondary small">Control Con licencia Inalambrico Personalizable.</p>
+                        <div class="mt-auto">
+                            <p class="producto-precio mb-3">$2000 MXN</p>
+                            <a href="Controles G7 PRO/G7PRO ZZZ.html" class="btn btn-gamer w-100">Ver control</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card d-flex flex-column">
+                    <div class="producto-imagen">
+                        <img src="Multimedia/G7 PRO (1).webp" alt="GameSir G7 HE">
+                    </div>
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <span class="producto-marca mb-1">GAMESIR</span>
+                        <h4 class="fw-bold">GameSir G7 PRO</h4>
+                        <p class="text-secondary small">Control alambrico con joysticks TMR.</p>
+                        <div class="mt-auto">
+                            <p class="producto-precio mb-3">$1,199 MXN</p>
+                            <a href="Controles G7 PRO/G7PRO.html" class="btn btn-gamer w-100">Ver control</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card d-flex flex-column">
+                    <div class="producto-imagen">
+                        <img src="Multimedia/G7 PRO Sunset BLVD (1).webp" alt="GameSir G7 HE">
+                    </div>
+                    <div class="p-4 d-flex flex-column flex-grow-1">
+                        <span class="producto-marca mb-1">GAMESIR</span>
+                        <h4 class="fw-bold">GameSir G7 PRO BLVD</h4>
+                        <p class="text-secondary small">Control Alambrico Costero.</p>
+                        <div class="mt-auto">
+                            <p class="producto-precio mb-3">$1,199 MXN</p>
+                            <a href="Controles G7 PRO/G7PRO Sunset BLVD.html" class="btn btn-gamer w-100">Ver control</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+        <!-- VENTANA MODAL DEL CARRITO (BOOTSTRAP) -->
+<div class="modal fade" id="modalCarrito" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white border-secondary">
+            <div class="modal-header border-secondary">
+                <h5 class="modal-title fw-bold">Tu Carrito <span class="texto-acento">GameSir</span></h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <!-- Aquí tu JS insertará los productos -->
+                <div id="lista-carrito"></div>
+                <hr class="border-secondary">
+                <div class="d-flex justify-content-between fs-5 fw-bold">
+                    <span>Total:</span>
+                    <span class="texto-acento">$<span id="total-carrito">0</span> MXN</span>
+                </div>
+            </div>
+            <div class="modal-footer border-secondary">
+                <button type="button" class="btn btn-outline-danger" onclick="vaciarCarrito()">Vaciar</button>
+                <button type="button" class="btn btn-gamer" onclick="finalizarCompra('gracias.html')">Finalizar compra</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- NOTIFICACIÓN TOAST (BOOTSTRAP) -->
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="toastCarrito" class="toast align-items-center text-bg-success border-0" role="alert">
+        <div class="d-flex">
+            <div class="toast-body fw-bold" id="mensaje-toast">
+                Producto agregado al carrito
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+        </div>
+    </div>
+</div>
+
+
+
+
+    <!-- FOOTER CON CONTADOR DE VISITAS -->
+<footer class="border-top border-secondary py-4 mt-5 text-center text-secondary">
+    <div class="container">
+        <p class="mb-1 fw-bold text-white">GAMESIR <span class="texto-acento">XBOX</span> — Proyecto Escolar PIA</p>
+        <p class="small mb-0">
+            Visitas desde este navegador: <span id="contador-visitas" class="badge bg-success">1</span>
+        </p>
+    </div>
+</footer>
+
+<!-- BOTÓN FLOTANTE PARA SUBIR -->
+<button class="btn-subir" onclick="subirArriba()" title="Volver arriba">↑</button>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
